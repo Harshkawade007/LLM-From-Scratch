@@ -13,3 +13,4 @@ wheels/
 #Downloaded files
 gpt2
 *.pth
+*_images
