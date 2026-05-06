@@ -1,0 +1,44 @@
+# Core ML
+torch
+torchvision
+torchaudio
+
+# HuggingFace
+transformers
+datasets
+tokenizers
+accelerate
+
+# OpenAI tokenizer
+tiktoken
+
+# Word embeddings
+gensim
+
+# Data processing
+numpy
+pandas
+scipy
+
+# Plotting
+matplotlib
+
+# Jupyter
+ipykernel
+ipython
+jupyter-client
+jupyter-core
+
+# Utilities
+tqdm
+requests
+pillow
+sympy
+regex
+filelock
+packaging
+rich
+
+# API client for model-as-a-judge evaluation
+groq
+
