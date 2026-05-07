@@ -711,6 +711,7 @@ The notebook does not require the API key until the final LLM-as-a-judge evaluat
 ```text
 .
 |-- Fine_tuned_LLM_Evaluation_final.ipynb   # Main notebook
+|-- notebook_assets/                        # Images used by the notebook markdown cells
 |-- gpt_download3.py                        # Helper for downloading GPT-2 weights
 |-- the-verdict.txt                         # Small text corpus used for language modeling
 |-- requirements.txt                        # pip dependencies
